@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> The deadline and I had a meeting, but it stood me up, so technically I was the one who got ghosted.
+> I didn't miss the deadline, I let it cross the finish line first — it looked nervous going alone.
