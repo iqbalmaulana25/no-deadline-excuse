@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const line = "The deadline and I had a meeting, but it stood me up, so technically I was the one who got ghosted.";
+const line = "I didn't miss the deadline, I let it cross the finish line first — it looked nervous going alone.";
 
 // Gate guard: single line of 1-200 characters (counted with the trailing newline).
 if (line.includes("\n") || line.trim().length === 0 || line.length + 1 > 200) {
